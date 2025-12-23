@@ -1,0 +1,12 @@
+{
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/api/auth/login": "pages/api/auth/login.js",
+  "/api/auth/register": "pages/api/auth/register.js",
+  "/api/books": "pages/api/books.js",
+  "/api/payments": "pages/api/payments.js",
+  "/books": "pages/books.js",
+  "/login": "pages/login.js",
+  "/pix": "pages/pix.js",
+  "/register": "pages/register.js"
+}
